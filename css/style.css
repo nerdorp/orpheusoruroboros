@@ -1,0 +1,85 @@
+.background {
+	width: 450px;
+	height: 700px;
+	background: #a1a295;
+	margin-left: 100px;
+	margin-top: 50px;
+	position: absolute;
+}
+.toprectangle {
+	width: 450px;
+	height: 170px;
+	background: #f3e4cd;
+	position: absolute;
+	margin-left: 100px;
+	margin-top: 50px;
+}
+.title {
+	position: absolute;
+	margin-left: 120px;
+	margin-top: 75px;
+	font-family: Times New Roman;
+	width: 400px;
+	font-size: 3.5em;
+	color: black;
+	text-align: center;
+	
+}
+.author {
+	position: absolute;
+	margin-left: 220px;
+	margin-top: 700px;
+	font-family: Times New Roman;
+	width: 200px;
+	font-size: 2em;
+	color: black;
+	text-align: center;
+}
+@keyframes circle1 {
+	0% { left: 0px }
+	50% { left: 180px }
+	100% { left: 0px }
+}
+.circle1 {
+	position: absolute;
+	width: 200px;
+    height: 200px;
+    border: 15px #ba5e76 solid;
+    border-radius: 100%;
+    margin-top: 250px;
+    margin-left: 120px;
+    opacity: 80%;
+    animation: circle1 2s infinite;
+}
+@keyframes circle2 {
+	0% { top: -100px }
+	50% { top: 100px }
+	100% { top: -100px }
+}
+.circle2 {
+	position: absolute;
+	width: 200px;
+    height: 200px;
+    border: 15px white solid;
+    border-radius: 100%;
+    margin-top: 350px;
+    margin-left: 300px;
+    opacity: 70%;
+    animation: circle2 2s infinite;
+}
+@keyframes circle3 {
+	0% { top: 20px }
+	50% { top: -170px }
+	100% { top: 20px }
+}
+.circle3 {
+	position: absolute;
+	width: 200px;
+    height: 200px;
+    border: 15px #6d6d61 solid;
+    border-radius: 100%;
+    margin-top: 450px;
+    margin-left: 160px;
+    opacity: 70%;
+    animation: circle3 2s infinite;
+}
